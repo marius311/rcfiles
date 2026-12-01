@@ -1,0 +1,8 @@
+theme = dark: Horizon, light: GitHub Light Default Thick
+font-family = "JetBrainsMono Nerd Font"
+shell-integration = bash
+cursor-click-to-move = true
+shell-integration-features = "no-cursor"
+
+keybind = shift+enter=text:\x1b\r
+keybind = cmd+enter=text:\x1b\r
