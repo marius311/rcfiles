@@ -20,3 +20,6 @@ while IFS= read -r -d '' f; do
         echo -e "${RED}✗ failed:${RESET} $dest -> $src\n  ${GRAY}$err${RESET}"
     fi
 done
+
+# deploy the yazi plugins pinned in .config/yazi/package.toml
+command -v ya >/dev/null && ya pkg install

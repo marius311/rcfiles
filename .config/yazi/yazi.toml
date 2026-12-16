@@ -2,3 +2,11 @@
 rules = [
 	{ url = "*", use = [ "open", "edit", "reveal" ] },
 ]
+
+[plugin]
+# On the cluster SMB mount, guess MIME types from file extensions (mime-ext)
+# and do not run `file`, which opens and reads every file over the network.
+prepend_fetchers = [
+	{ url = "/mnt/strangelove-clusterfs/**",                    run = "mime-ext.local", prio = "high", group = "mime" },
+	{ url = "/System/Volumes/Data/mnt/strangelove-clusterfs/**", run = "mime-ext.local", prio = "high", group = "mime" },
+]
